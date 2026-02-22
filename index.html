@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Herr Sonnenschein – Café in Münster</title>
+  <meta name="description" content="Herr Sonnenschein – Stylishes Café in Münster für Kaffee, Frühstück & Backwaren. Studentisches Flair, Sauerteigbrot & entspannte Atmosphäre." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf7f3;
+      --dark: #1f1f1f;
+      --accent: #c49a6c;
+      --muted: #6f6f6f;
+      --card: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)), url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: #fff;
+      padding: 2rem;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      max-width: 600px;
+      margin: 0 auto 2rem;
+      font-size: 1.1rem;
+      opacity: .95;
+    }
+
+    header a {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      padding: .9rem 1.6rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 3rem;
+      align-items: center;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.06);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .feature {
+      background: var(--card);
+      padding: 1.5rem;
+      border-radius: 14px;
+    }
+
+    .reviews {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .review {
+      background: var(--card);
+      padding: 1.5rem;
+      border-radius: 14px;
+      font-size: .95rem;
+    }
+
+    .review span {
+      display: block;
+      margin-top: .8rem;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    .info {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 20px;
+      padding: 2.5rem;
+      display: grid;
+      gap: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Herr Sonnenschein</h1>
+    <p>Stylishes Café in Münster für richtig guten Kaffee, Sauerteigbrot und entspannte Frühstücksmomente – studentisch, gemütlich, ehrlich.</p>
+    <a href="#besuch">Besuch planen</a>
+  </div>
+</header>
+
+<section class="two-col">
+  <div>
+    <h2>Ein Café zum Wohlfühlen</h2>
+    <p>Herr Sonnenschein verbindet spannende Architektur mit gemütlichem Interior: alte Schulstühle, 50er‑Jahre‑Sessel und eine offene Empore sorgen für Charakter. Kein Schicki‑Micki – sondern ein Ort, an dem man bleibt.</p>
+  </div>
+  <div class="card">
+    <p><strong>Atmosphäre:</strong> ruhig, kreativ, studentisch</p>
+    <p><strong>Perfekt für:</strong> Frühstück, Kaffee & lange Gespräche</p>
+    <p><strong>Vibe:</strong> stylisch, aber nicht abgehoben</p>
+  </div>
+</section>
+
+<section>
+  <h2>Essen & Getränke</h2>
+  <p>Vom Sauerteigbrot bis zum Cappuccino – hier wird Wert auf Geschmack gelegt. Auch vegane Optionen sind fester Bestandteil der Karte.</p>
+
+  <div class="features">
+    <div class="feature">🥖 Sauerteigbrot (Highlight!)</div>
+    <div class="feature">🥑 Avocadobrot & Frühstücksgerichte</div>
+    <div class="feature">☕ Sehr guter Kaffee & Kuchen</div>
+    <div class="feature">🌱 Vegane Optionen vorhanden</div>
+  </div>
+
+  <p style="margin-top:1.5rem;color:var(--muted)">Hinweis: Matcha gibt’s (noch) nicht.</p>
+</section>
+
+<section>
+  <h2>Stimmen aus der Community</h2>
+  <div class="reviews">
+    <div class="review">„Das Avocadobrot und der Cappuccino waren lecker. Süßes Café mit vielen Frühstücks- und Mittagsspeisen.“<span>Google Rezension</span></div>
+    <div class="review">„Supernette Studis im Service. Nicht alles perfekt, aber sehr sympathisch.“<span>Google Rezension</span></div>
+    <div class="review">„Interessante Architektur, viel studentisches Flair. Man fühlt sich einfach wohl.“<span>Google Rezension</span></div>
+    <div class="review">„Kaffee und Kuchen top! Frühstück solide, aber nicht außergewöhnlich.“<span>Google Rezension</span></div>
+  </div>
+</section>
+
+<section id="besuch">
+  <h2>Besuch planen</h2>
+  <div class="info">
+    <p><strong>Adresse:</strong> Königstraße 43, 48143 Münster</p>
+    <p><strong>Öffnungszeiten:</strong> variieren – am Wochenende früh da sein</p>
+    <p><strong>Tipp:</strong> Für entspanntes Frühstück lieber reservieren</p>
+    <p><strong>Good to know:</strong> Bei viel Betrieb zahlt man auch mal direkt an der Theke</p>
+  </div>
+</section>
+
+<footer>
+  <p>© Herr Sonnenschein – Café in Münster</p>
+</footer>
+
+</body>
+</html>
